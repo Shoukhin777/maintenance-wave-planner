@@ -1,0 +1,28 @@
+# Maintenance Wave Planner
+
+> Plan rolling maintenance waves while respecting declared service minimums and failure-domain limits.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Node/service inventory, online status, maintenance targets and minimums
+- Outputs: Maintenance waves and unscheduled targets
+- Example: `python tool.py maintenance.json`
+- Limitations: Greedy offline planning; assumes restoration between waves and does not execute maintenance.
+- Topics: maintenance, high-availability, sre, orchestration, python, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
